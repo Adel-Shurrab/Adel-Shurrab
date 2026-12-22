@@ -21,15 +21,15 @@ Laravel Backend Developer | PHP | REST APIs | Filament | Livewire
 
 ## About Me
 
-I am a **Laravel Backend Developer** with hands-on experience building and maintaining production applications, workflow-driven platforms, REST APIs, and administrative systems.
+I am a **Laravel Backend Developer** with 3+ years of hands-on PHP experience, including contributions to production applications, workflow-driven platforms, REST APIs, and administrative systems.
 
 I focus on developing backend solutions that are reliable, secure, maintainable, and aligned with real operational requirements. My experience includes role-based access control, queue processing, real-time notifications, third-party integrations, scheduled jobs, document generation, and database automation.
 
-- Backend Developer at **University College of Ability Development — ADC**
+- Backend Developer Intern at **University College of Ability Development — ADC** (Nov 2025–Sep 2026)
 - Based in **Khan Yunis, Palestine**
 - Open to **remote backend roles and contract opportunities**
-- Completing a B.Sc. in **Computer Systems Engineering**
-- Cumulative average: **85.83% — Very Good**
+- B.Sc. in **Computer Systems Engineering**, Palestine Technical College – Deir Al-Balah (Aug 2026)
+- Cumulative average: **87.04% — Very Good**
 
 ---
 
@@ -72,14 +72,14 @@ I focus on developing backend solutions that are reliable, secure, maintainable,
 
 ## Professional Experience
 
-### Backend Developer — ADC
+### Backend Developer Intern — ADC
 
 **University College of Ability Development**  
-**November 2025 — Present**
+**November 2025 — September 2026**
 
-I develop and maintain a production training management platform using **PHP 8.3, Laravel 12, Filament, Livewire, MySQL, and Laravel Sanctum**.
+I contributed to the development and maintenance of a production training management platform using **PHP 8.3, Laravel 12, Filament, Livewire, MySQL, and Laravel Sanctum**. The platform processed 2,556 applications in under a year and supports 10 user roles with scoped access.
 
-My responsibilities and contributions include:
+My responsibilities and contributions included:
 
 - Developing public trainee application workflows with dynamic fields, real-time validation, file uploads, and application-status tracking.
 - Implementing role-based administrative workflows for multiple organizational and operational roles.
@@ -114,6 +114,7 @@ Key features:
 - Automated database backups.
 - Runtime controls for maintenance mode, training availability, and reapplication policies.
 
+📘 **[View Public Technical Case Study](https://github.com/Adel-Shurrab/prcs-training-system-case-study)** — architecture, workflows, and my backend contributions.  
 🔗 [View Live Platform](https://train.adc.edu.ps/welcome)
 
 ---
